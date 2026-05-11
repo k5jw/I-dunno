@@ -7,7 +7,7 @@ A Brotato-esque top-down roguelike shooter game built with Pygame!
 - **Wave-based Survival**: Survive increasingly difficult waves of enemies
 - **Weapon System**: Multiple weapon types with different fire rates and spread patterns
   - Pistol: Fast, accurate
-  - Rifle: Very fast, slight spread
+  - Rifle: Very fast, slight sprea
   - Shotgun: Slow, high damage, wide spread
   - Rocket: Slow, massive damage
 - **Progression System**: Gain experience, level up, and increase your stats
